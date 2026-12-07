@@ -1,0 +1,28 @@
+# mohammadsaud.com on Hostinger, which reads Apache .htaccess. GitHub Pages ignores this file.
+Options -MultiViews -Indexes
+DirectoryIndex index.html
+AddType "text/markdown; charset=utf-8" .md
+AddType "text/plain; charset=utf-8" .txt
+
+RewriteEngine On
+
+# one host: www goes to the apex in a single hop, so search engines see one copy of each page
+RewriteCond %{HTTP_HOST} ^www\.mohammadsaud\.com$ [NC]
+RewriteRule ^ https://mohammadsaud.com%{REQUEST_URI} [R=301,L]
+
+# content negotiation: a request that accepts text/markdown gets the page's Markdown version at the same URL
+RewriteCond %{HTTP:Accept} text/markdown [NC]
+RewriteRule ^(projects/)?(?:index\.html)?$ $1index.md [L]
+
+<IfModule mod_headers.c>
+  # RFC 8288 Link headers: each page names its Markdown version, llms.txt and the sitemap. MDDIR is the page's
+  # folder (/ or /projects/), taken from the URL as requested, before any rewrite.
+  # HTML and Markdown share a URL, so caches must key on Accept.
+  SetEnvIf Request_URI "^(/(?:projects/)?)(?:index\.(?:html|md))?$" MDDIR=$1
+  Header always set Link "<%{MDDIR}eindex.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\"" env=MDDIR
+  Header always merge Vary Accept env=MDDIR
+
+  # the Markdown and text copies point search engines back at the HTML page
+  SetEnvIf Request_URI "^(/(?:projects/)?)index\.md$" MDCANON=$1
+  Header always append Link "<https://mohammadsaud.com%{MDCANON}e>; rel=\"canonical\"" env=MDCANON
+</IfModule>

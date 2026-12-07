@@ -1,0 +1,18 @@
+# Mohammad Saud
+
+> Applied AI Orchestrator · Founder · Growth & Forward Deployed Engineer in Ballarat, Victoria, Australia. Builds tools that help people find evidence, work with data and automate manual processes: RAG and document processing at CeRDI (Federation University Australia), founder of the KidneyMate digital health startup, and a workforce automation platform. Bachelor of IT, Federation University Australia, 2026 (GPA 6.167/7). Open to graduate and associate roles in applied AI, forward deployed engineering and software anywhere in Australia.
+
+## Pages
+
+- [Home](https://mohammadsaud.com/index.md): profile, key figures, experience, education, capabilities, recognition and contact
+- [Projects](https://mohammadsaud.com/projects/index.md): four case studies with role, status, figures and technology
+
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/mohammadsaud/)
+- [GitHub](https://github.com/msaud1959)
+- [KidneyMate](https://kidneymate.com.au/)
+
+## Optional
+
+- [Everything above in one file](https://mohammadsaud.com/llms-full.txt)

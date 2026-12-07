@@ -1,4 +1,5 @@
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 
-Sitemap: https://msaud1959.github.io/sitemap.xml
+Sitemap: https://mohammadsaud.com/sitemap.xml

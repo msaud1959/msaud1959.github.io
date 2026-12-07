@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://msaud1959.github.io/</loc></url>
-  <url><loc>https://msaud1959.github.io/projects/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://mohammadsaud.com/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <image:image><image:loc>https://mohammadsaud.com/assets/mohammad-saud.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mohammadsaud.com/projects/</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
 </urlset>
